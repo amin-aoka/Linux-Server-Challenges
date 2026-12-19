@@ -6,4 +6,4 @@ ps aux > to see all ongoing processes and their ids
 
 fuser {bad file directory} > to find the process id related to bad file
 
-kill to terminate the process id
+kill > to terminate the process id
