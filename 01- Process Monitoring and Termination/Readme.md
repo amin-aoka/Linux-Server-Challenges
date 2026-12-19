@@ -30,7 +30,7 @@ kill {id of the process}
 
 <h2>Verification</h2>
 
-i checked whether process is terminated or not via both approajced:
+I checked whether process is terminated or not via two approaches:
 1_ cat command to check if new logs are being issued
 2- ps -p {process id} to see if process terminated.
 
