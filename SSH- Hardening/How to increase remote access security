@@ -1,1 +1,21 @@
-hi
+### SSH Hardening Challenges
+
+**Change the Routine Port of SSH:**
+
+In this method, instead of strengthening the lock, we change the keyhole so random hackers scanning usual ports cannot have the opportunity, as we no longer use the standard port 22 to connect remotely via SSH.
+
+This would be done by altering the configuration in `/etc/ssh/sshd_config`.
+
+**Note 1:** Remember to avoid locking yourself out of the server. Keep your earlier SSH windows open.
+
+**Note 2:** Add the newly configured port to the SSH configuration file and also to your firewall.
+
+You may need to restart SSH or reboot the server (in my VPS case) to make it effective.
+
+In my case, despite reloading SSH, when I checked for listening ports using the `ss -tulnp` command, I still could not see the new SSH port unless I rebooted.
+
+**Note 3:** Disable port 22, as you are no longer using it.
+
+Again, make sure you do not lock yourself out of your own server by keeping an SSH window open.
+
+**Note 4:** In some cases, there might be other SSH configuration files that override `sshd_config`, so make the required changes if necessary.
